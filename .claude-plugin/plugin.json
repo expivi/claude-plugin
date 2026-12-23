@@ -7,7 +7,7 @@
     "name": "Expivi B.V.",
     "url": "https://www.expivi.com"
   },
-  "license": "MIT",
+  "license": "Apache-2.0",
   "icon": "./assets/icon.png",
   "documentationUrl": "https://docs.expivi.com/docs/ai/use-expivi-mcp",
   "supportUrl": "https://www.expivi.com/contact-us/",
