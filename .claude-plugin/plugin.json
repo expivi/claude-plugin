@@ -7,9 +7,13 @@
     "name": "Expivi B.V.",
     "url": "https://www.expivi.com"
   },
+  "homepage": "https://www.expivi.com",
+  "repository": "https://github.com/expivi/claude-plugin",
   "license": "Apache-2.0",
+  "keywords": ["expivi", "product configurator", "cpq", "3d configurator", "ecommerce"],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://docs.expivi.com/docs/ai/use-expivi-mcp",
   "supportUrl": "https://www.expivi.com/contact-us/",
-  "privacyPolicyUrl": "https://www.expivi.com/privacy-statement/"
+  "privacyPolicyUrl": "https://www.expivi.com/privacy-statement/",
+  "termsOfServiceUrl": "https://www.expivi.com/license-policy/"
 }
