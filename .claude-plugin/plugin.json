@@ -1,0 +1,15 @@
+{
+  "name": "expivi",
+  "displayName": "Expivi",
+  "version": "1.0.0",
+  "description": "Set up and manage your Expivi product configurator catalogs, product offers, prices, rules and media from Claude.",
+  "author": {
+    "name": "Expivi B.V.",
+    "url": "https://www.expivi.com"
+  },
+  "license": "MIT",
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://docs.expivi.com/docs/ai/use-expivi-mcp",
+  "supportUrl": "https://www.expivi.com/contact-us/",
+  "privacyPolicyUrl": "https://www.expivi.com/privacy-statement/"
+}
